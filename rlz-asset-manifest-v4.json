@@ -1,0 +1,194 @@
+{
+  "version": "4.0-draft",
+  "compatible_engine": "v2.9.4; new assets require integration",
+  "cell_size": [
+    128,
+    128
+  ],
+  "fps": 10,
+  "direction": "front / facing right motion draft; horizontal mirror only where suitable; no true rear or side NPC frames",
+  "npc_groups": [
+    {
+      "roles": [
+        "adventurer",
+        "ranger",
+        "merchant",
+        "guard",
+        "farmer",
+        "villager",
+        "guild_clerk",
+        "courier"
+      ],
+      "atlases": {
+        "idle": "rlz-npc-idle-01.png",
+        "walk": "rlz-npc-walk-01.png",
+        "run": "rlz-npc-run-01.png",
+        "attack": "rlz-npc-attack-01.png",
+        "hit": "rlz-npc-hit-01.png",
+        "guard": "rlz-npc-guard-01.png",
+        "cast": "rlz-npc-cast-01.png",
+        "dodge": "rlz-npc-dodge-01.png"
+      }
+    },
+    {
+      "roles": [
+        "herbalist",
+        "apothecary",
+        "smith",
+        "engineer",
+        "market_vendor",
+        "fisher",
+        "baker",
+        "traveller"
+      ],
+      "atlases": {
+        "idle": "rlz-npc-idle-02.png",
+        "walk": "rlz-npc-walk-02.png",
+        "run": "rlz-npc-run-02.png",
+        "attack": "rlz-npc-attack-02.png",
+        "hit": "rlz-npc-hit-02.png",
+        "guard": "rlz-npc-guard-02.png",
+        "cast": "rlz-npc-cast-02.png",
+        "dodge": "rlz-npc-dodge-02.png"
+      }
+    },
+    {
+      "roles": [
+        "city_watch",
+        "guild_swordsman",
+        "guild_mage",
+        "miner",
+        "dock_worker",
+        "scribe",
+        "hunter",
+        "mechanic"
+      ],
+      "atlases": {
+        "idle": "rlz-npc-idle-03.png",
+        "walk": "rlz-npc-walk-03.png",
+        "run": "rlz-npc-run-03.png",
+        "attack": "rlz-npc-attack-03.png",
+        "hit": "rlz-npc-hit-03.png",
+        "guard": "rlz-npc-guard-03.png",
+        "cast": "rlz-npc-cast-03.png",
+        "dodge": "rlz-npc-dodge-03.png"
+      }
+    }
+  ],
+  "party": {
+    "azrhoque": {
+      "file": "rlz-azrhoque-combat-motion-draft.png",
+      "rows": [
+        "idle",
+        "walk",
+        "run",
+        "attack",
+        "hit",
+        "guard",
+        "cast",
+        "dodge"
+      ],
+      "source": "rlz-party-atlas.png row 2 (right), original pixels with translation/rotation; no new hand-drawn poses; preview only"
+    },
+    "aireal": {
+      "file": "rlz-aireal-combat-motion-draft.png",
+      "rows": [
+        "idle",
+        "walk",
+        "run",
+        "attack",
+        "hit",
+        "guard",
+        "cast",
+        "dodge"
+      ],
+      "source": "rlz-party-atlas.png row 2 (right), original pixels with translation/rotation; no new hand-drawn poses; preview only"
+    }
+  },
+  "icons": {
+    "weapons": {
+      "file": "rlz-weapons-icons-v4.png",
+      "cols": 6,
+      "rows": 4,
+      "ids": [
+        "warglaives",
+        "dagger",
+        "iron_sword",
+        "longsword",
+        "greatsword",
+        "rapier",
+        "battle_axe",
+        "hand_axe",
+        "warhammer",
+        "mace",
+        "spear",
+        "halberd",
+        "wooden_bow",
+        "recurve_bow",
+        "crossbow",
+        "mage_staff",
+        "wand",
+        "spellbook",
+        "training_sword",
+        "buckler",
+        "tower_shield",
+        "mana_focus",
+        "short_blade",
+        "scythe"
+      ],
+      "existing_art": [
+        "warglaives",
+        "dagger"
+      ],
+      "new_items": "concept only; not canon or owned"
+    },
+    "equipment": {
+      "file": "rlz-equipment-icons-v4.png",
+      "cols": 6,
+      "rows": 4,
+      "ids": [
+        "armor",
+        "tactical",
+        "royal_costume",
+        "boots",
+        "leather_vest",
+        "steel_helmet",
+        "hood",
+        "cloth_robe",
+        "gauntlets",
+        "bracers",
+        "cape",
+        "utility_belt",
+        "leather_gloves",
+        "travel_boots",
+        "plate_boots",
+        "shoulder_plates",
+        "backpack",
+        "pouch",
+        "goggles",
+        "mana_ring",
+        "amulet",
+        "healing_potion",
+        "mana_potion",
+        "repair_kit"
+      ],
+      "existing_art": [
+        "armor",
+        "tactical",
+        "royal_costume",
+        "boots"
+      ],
+      "new_items": "concept only; not canon or owned"
+    }
+  },
+  "canon_policy": "All original reference files are unchanged. New generic NPC and item artwork is draft, never assigned to named characters or granted to inventory.",
+  "source_sha256": {
+    "rlz-ambient-motion-atlas.png": "342233bbe0da415da339c302bd91cff5bbd4dc78661c63c1962c71437ac7c387",
+    "world-map-reference.png": "480a9e73136cd914cedcbbd411a8e3ce1429a7bc6a309c4a80ee71810064e52e",
+    "rlz-combat-vfx-atlas.png": "be34e83257c0a076fefa799de93483ccc18f160d506f72646f6ad8ea4a712e2b",
+    "rlz-world-atlas.png": "fc4bceee3b4666936a11aaca033533686a566d5870c7dbbe592a62c18ba7bc85",
+    "canon-roster-reference.png": "8e36a30a7c43307d5a176a91e1254fa74efe1f3bc15c245dde7dd01f62f1112b",
+    "rlz-terrain-atlas.png": "296977b3cfb1c8744b6ac74e42ab5b9e6d48e54cb2490594cce693c9191fac2b",
+    "rlz-party-atlas.png": "a4bfc7dc0c9942f62e4ce1d759cba832fa3fc8a9ab7c2d75ffc289fbde4b832a"
+  }
+}
